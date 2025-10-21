@@ -1,0 +1,256 @@
+{
+    "video": "https://www.youtube.com/watch?v=8aGhZGBdrM4",
+    "progress": 63,
+    "topics": [
+        {
+            "id": 1,
+            "title": "Advanced story telling techniques for writers: Personas, Characters & Plots",
+            "week": "Week 1-4",
+            "lessons": [
+                {
+                    "name": "Introduction",
+                    "locked": true
+                },
+                {
+                    "name": "Course Overview",
+                    "locked": true
+                },
+                {
+                    "name": "Course Overview",
+                    "questions": "0",
+                    "minutes": "10 ",
+                    "locked": false,
+                    "pdf": "/Alphabet Identification.pdf"
+                },
+                {
+                    "name": "Course Exercise / Reference Files",
+                    "locked": true
+                },
+                {
+                    "name": "Code Editor Installation (Optional if you have one)",
+                    "locked": true
+                },
+                {
+                    "name": "Embedding PHP in HTML",
+                    "locked": true,
+                    "exam": 1
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Advanced story telling techniques for writers: Personas, Characters & Plots",
+            "week": "Week 5-8",
+            "lessons": [
+                {
+                    "name": "Defining Functions",
+                    "locked": true
+                },
+                {
+                    "name": "Function Parameters",
+                    "locked": true
+                },
+                {
+                    "name": "Return Values From Functions",
+                    "questions": "2",
+                    "minutes": "15",
+                    "locked": false,
+                    "pdf": "/Alphabet Identification.pdf"
+                },
+                {
+                    "name": "Global Variable and Scope",
+                    "locked": true
+                },
+                {
+                    "name": "Newer Way of creating a Constant",
+                    "locked": true
+                },
+                {
+                    "name": "Exam",
+                    "locked": true,
+                    "exam": 2
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Advanced story telling techniques for writers: Personas, Characters & Plots",
+            "week": "Week 5-8",
+            "lessons": [
+                {
+                    "name": "Defining Functions",
+                    "locked": true
+                },
+                {
+                    "name": "Function Parameters",
+                    "locked": true
+                },
+                {
+                    "name": "Return Values From Functions",
+                    "questions": "2",
+                    "minutes": "15",
+                    "locked": false,
+                    "pdf": "/Alphabet Identification.pdf"
+                },
+                {
+                    "name": "Global Variable and Scope",
+                    "locked": true
+                },
+                {
+                    "name": "Newer Way of creating a Constant",
+                    "locked": true
+                },
+                {
+                    "name": "Exam",
+                    "locked": true,
+                    "exam": 2
+                }
+            ]
+        }
+    ],
+    "materials": {
+        "Duration": "3 weeks",
+        "Lessons": "8",
+        "Enrolled": "65 students",
+        "Language": "English"
+    },
+    "comments": [
+        {
+            "id": 1,
+            "avatar": "/comment_1.jpg",
+            "studentsName": "Student Name Goes Here",
+            "date": "Oct 10, 2021",
+            "comment": "Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        },
+        {
+            "id": 2,
+            "avatar": "/comment_2.jpg",
+            "studentsName": "Student Name Goes Here",
+            "date": "Oct 10, 2021",
+            "comment": "Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        },
+        {
+            "id": 3,
+            "avatar": "/comment_3.jpg",
+            "studentsName": "Student Name Goes Here",
+            "date": "Oct 10, 2021",
+            "comment": "Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        }
+    ],
+    
+        "exams": [
+            {
+                "id": 1,
+                "name": "Exam 1: Web Fundamentals",
+                "qu": [
+                    {
+                        "id": 1,
+                        "question": "What is the main purpose of HTML in building a web page?",
+                        "options": [
+                            "Define the style and design of the page",
+                            "Add interactivity and programming logic",
+                            "Create the basic structure and content",
+                            "Manage databases on the server"
+                        ]
+                    },
+                    {
+                        "id": 2,
+                        "question": "For which of the following variables should the 'const' keyword be used in JavaScript to ensure its value cannot be reassigned?",
+                        "options": [
+                            "A loop counter",
+                            "A value that will change multiple times",
+                            "A fixed URL or API key",
+                            "A variable not used outside the function scope"
+                        ]
+                    },
+                    {
+                        "id": 3,
+                        "question": "Which CSS property is used to change the background color of an element?",
+                        "options": [
+                            "text-color",
+                            "background-color",
+                            "fill",
+                            "border-color"
+                        ]
+                    },
+                    {
+                        "id": 4,
+                        "question": "What is the best way to represent an ordered list of items in HTML?",
+                        "options": [
+                            "<p>",
+                            "<a>",
+                            "<ol>",
+                            "<div>"
+                        ]
+                    },
+                    {
+                        "id": 5,
+                        "question": "What does the term 'API' mean in software development?",
+                        "options": [
+                            "Application Process Initialization",
+                            "Application Programming Interface",
+                            "Asynchronous Processing of Information",
+                            "Automated Archiving System"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": 2,
+                "name": "Exam 2: Advanced Applications",
+                "qu": [
+                    {
+                        "id": 1,
+                        "question": "In JavaScript, which function is most commonly used to add a new element to the end of an array?",
+                        "options": [
+                            ".pop()",
+                            ".shift()",
+                            ".push()",
+                            ".slice()"
+                        ]
+                    },
+                    {
+                        "id": 2,
+                        "question": "Which of the following CSS properties is used to arrange elements side-by-side in a single line with high flexibility?",
+                        "options": [
+                            "position: absolute",
+                            "display: block",
+                            "display: flex",
+                            "opacity: 0"
+                        ]
+                    },
+                    {
+                        "id": 3,
+                        "question": "What is the standard configuration file used to track project dependencies and settings in a Node.js environment?",
+                        "options": [
+                            "config.json",
+                            "package.json",
+                            "index.html",
+                            "data.xml"
+                        ]
+                    },
+                    {
+                        "id": 4,
+                        "question": "In the context of an API, which HTTP request method is typically used to retrieve data from a server?",
+                        "options": [
+                            "POST",
+                            "PUT",
+                            "GET",
+                            "DELETE"
+                        ]
+                    },
+                    {
+                        "id": 5,
+                        "question": "What does the `<h1>` tag represent semantically in HTML?",
+                        "options": [
+                            "The smallest possible text size on the page",
+                            "A normal text paragraph",
+                            "The largest and most important heading on the page",
+                            "An invisible hyperlink"
+                        ]
+                    }
+                ]
+            }
+        ]
+    
+}
